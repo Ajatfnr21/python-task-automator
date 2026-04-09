@@ -1,0 +1,25 @@
+# Python Task Automator Configuration
+
+app:
+  name: "Python Task Automator"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - Task scheduling
+  - Concurrent execution
+  - Error handling
+
+tech_stack:
+  - Schedule
+  - Threading
+  - YAML
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
