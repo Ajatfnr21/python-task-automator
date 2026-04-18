@@ -1,0 +1,3 @@
+croniter>=1.3.0
+schedule>=1.2.0
+psutil>=5.9.0
